@@ -224,7 +224,7 @@ uv run ruff format --check backend/ main.py
 uv run pytest
 ```
 
-In this review environment on Python 3.12 the suite passed: **51 tests collected and passed** (with two upstream deprecation warnings from LangGraph and Starlette's TestClient). Frontend checks also passed: `npm ci`, `npm run lint`, and `npm run build`.
+Verified on Python 3.12 with mocked API clients (**51 tests passing**), alongside `npm ci`, `npm run lint`, and `npm run build` in `frontend/`.
 
 CI (`.github/workflows/ci.yml`) runs the same backend lint, format check, and pytest with coverage, plus the frontend lint and build on Node 22.
 
@@ -241,7 +241,7 @@ CI (`.github/workflows/ci.yml`) runs the same backend lint, format check, and py
 
 ## Branding note
 
-The GitHub repository is named **ScoutIII**, while the app name shown in the UI, API metadata, package, and docs is **Scoutii** (and internal IDs use `scoutii`). This review does not rename the brand; any decision to standardize one name is left to the owner and orchestrator.
+The GitHub repository is named **ScoutIII**, while the app name shown in the UI, API metadata, package, and docs is **Scoutii** (with internal identifiers using `scoutii`).
 
 ## License
 
